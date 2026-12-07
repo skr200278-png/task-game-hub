@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101c2c">
+  <title>Task & Game Hub</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div><small>WELCOME TO</small><h1>Task & Game Hub</h1><p>খেলুন · কাজ করুন · পয়েন্ট সংগ্রহ করুন</p></div>
+      <div class="avatar">🎮</div>
+    </header>
+    <section class="balance">
+      <span>আপনার পয়েন্ট</span><strong id="points">০</strong><small>শুরু করার জন্য নিচের অপশন বেছে নিন</small>
+    </section>
+    <section class="grid">
+      <button class="tile" data-section="tasks"><b>📝</b><strong>Task Center</strong><small>দৈনিক কাজ ও কুইজ</small></button>
+      <button class="tile" data-section="games"><b>🎯</b><strong>Game Center</strong><small>মজার গেম খেলুন</small></button>
+      <button class="tile" data-section="wallet"><b>💳</b><strong>Wallet</strong><small>পয়েন্ট ও লেনদেন</small></button>
+      <button class="tile" data-section="referral"><b>👥</b><strong>Referral</strong><small>বন্ধু আমন্ত্রণ</small></button>
+      <button class="tile" data-section="leaderboard"><b>🏆</b><strong>Leaderboard</strong><small>সেরা খেলোয়াড়</small></button>
+      <button class="tile" data-section="profile"><b>👤</b><strong>Profile</strong><small>আপনার অ্যাকাউন্ট</small></button>
+    </section>
+    <section class="panel" id="panel">
+      <h2>আজকের Hub</h2>
+      <p>Telegram-এর ভেতর থেকেই আপনার Task & Game Hub ব্যবহার করুন।</p>
+      <div class="notice">প্রাথমিক সংস্করণ: পয়েন্টের ডেমো UI প্রস্তুত। বাস্তব পুরস্কার চালুর আগে সার্ভার যাচাই, ডাটাবেস নীতি ও অ্যাডমিন অনুমোদন সম্পন্ন করতে হবে।</div>
+    </section>
+    <footer>Task & Game Hub · Play fairly</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
